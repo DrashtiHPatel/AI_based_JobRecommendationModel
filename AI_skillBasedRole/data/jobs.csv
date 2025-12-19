@@ -1,0 +1,16 @@
+Employer,Title,Company,Email,City,State,Country,Experience,Skills,Salary,Type
+XYZ,System Administrator,SONI AND SONI,xyz@gmail.com,Ahmedabad,Gujarat,India,2,"Network Administration, Server Management, Troubleshooting, Security Management, Backup and Recovery, Scripting (e.g. PowerShell), Virtualization, Hardware Maintenance,",23300,Part-Time
+ABC Corp,DevOps Engineer,ABC Technologies,abc@gmail.com,Bangalore,Karnatak,India,3,"Python, AWS, Docker, Kubernetes, CI/CD, Terraform, SQL",120000,Full-Time
+XYZ Ltd,Machine Learning Engineer,XYZ Solutions,xyzltd@gmail.com,Bangalore,Karnatak,India,5,"Machine Learning, Deep Learning, TensorFlow, Python, Cloud Computing, SQL",140000,Full-Time
+SecureSoft,Cloud Security Architect,SecureSoft Inc.,secureSoft@gmail.com,Bangalore,Karnatak,India,7,"Project Management, Agile, Scrum, Cloud Security, DevSecOps, Risk Management",180000,Full-Time
+DataViz,Data Analyst,DataViz Analytics,dataViz@gmail.com,Mumbai,Maharashtra,India,2,"Python, SQL, Pandas, Data Analysis, Tableau, Power BI",80000,Full-Time
+WebSoft,Full-Stack Developer,WebSoft Pvt Ltd,websoft@gmail.com,Delhi,Delhi,India,1,"JavaScript, React, Node.js, Express.js, MongoDB, REST APIs",60000,Internship
+Rohan,Full-Stack Developer,xyz,rohan@gmail.com,Ahmedabad,Gujarat,India,1,"html,css,bootstrap",11000,Part-Time
+Rohan,python developer,xyz,rohan@gmail.com,Ahmedabad,Gujarat,India,2,"python,pandas,numpy",21000,Full-Time
+XYZ,Data Administrator,SONI and SONI,xyz@gmail.com,Mumbai,Maharashtra,India,3,"Python,Pandas,Numpy",28000,Full-Time
+Haresh,Data Analyst,Ganesh Engineering ,haresh@gmail.com,Udaipur,Rajasthan,India,3,"Python,SQL,Machine Learning",32000,Full-Time
+Twinkle,Software Engineer,Infolabz,info@gmail.com,Ahmedabad,Gujarat,India,2,"Python,Data Structure,Debugging,Testing",35000,Full-Time
+Twinkle,Data Analyst,Infolabz,info_ben@gmail.com,Bengaluru,Karnataka,India,3,"Python,Data Visualization,SQL,Statistical Analysis",30000,Full-Time
+Twinkle,Web Developer,Infolabz,info_delhi@gmail.com,Delhi,Delhi,India,1,"Html,CSS,JavaScript,PHP,Node,SQL",25000,Part-Time
+Twinkle,Database Administrator,Infolabz,info@gmail.com,Gandhinagar,Gujarat,India,3,"SQL,database design,data security,data backup and recovery",39000,Full-Time
+Twinkle,UX/UI Designer,Infolabz,info_ben@gmail.com,Bengaluru,Karnataka,India,0,"User reseach, wireframing,prototyping,visual design,user interface principles,accessibility",39000,Internship

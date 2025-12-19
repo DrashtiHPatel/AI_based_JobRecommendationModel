@@ -1,0 +1,70 @@
+{
+    "ABC": {
+        "password": "$2b$12$myywjmdJm.JSMfLnIzJwVOuXs3fIoFtFRAV7EgbjjlYPV9p/mz3jW",
+        "role": "Job Seeker"
+    },
+    "XYZ": {
+        "password": "$2b$12$XTvGpf1Kpp1dbOP0dQI3QOYl73CTpy5NaJwvVkAL1DPUWMSX7045W",
+        "role": "Employer"
+    },
+    "Jane": {
+        "password": "$2b$12$NRlp78Jgsag8VaRKn9zd0.FOK0MepJU0PN26Gqj4S0JLIyOXer1Ui",
+        "role": "Job Seeker"
+    },
+    "Mark": {
+        "password": "$2b$12$ES3d55k5iZovnsiRLe92texPqq.JtSC2M7jn/5QtLYUNQvomB9P/y",
+        "role": "Job Seeker"
+    },
+    "Lisa": {
+        "password": "$2b$12$137qTeWSPrTOxb1vgUHyhuqSA8CjXebki6oNqqWmOIxMfeh7jVbt2",
+        "role": "Job Seeker"
+    },
+    "Alex": {
+        "password": "$2b$12$mZiJFO7kG0f0eay3PJdHQuw94G2oYSn7qKdNN0zPRMzTxe0w3ViTS",
+        "role": "Job Seeker"
+    },
+    "DEF": {
+        "password": "$2b$12$t1JSisbodW0Oy9Hb2htkAOdj.lyIO2S4i8IrnDI37PLKTJLwLchmC",
+        "role": "Job Seeker"
+    },
+    "DataViz": {
+        "password": "$2b$12$fncwtRK2HTcD7qD09hodVeOBo1FHBZsBVvsYAHT6K4QK2PkZo1yi6",
+        "role": "Employer"
+    },
+    "Rohan@gmail.com": {
+        "password": "$2b$12$W1Pbae156vO8CpS46Dhu/.K8cKonCHYtXWR75PCfv2Qi6pHjdnxqu",
+        "role": "Employer"
+    },
+    "shubh@gmail.com": {
+        "password": "$2b$12$CvZt6ysr/52y1eP3A8SVauBSLL4AJhFgk/PIAiDwPgt4RHRsvY.SO",
+        "role": "Job Seeker"
+    },
+    "Drashti": {
+        "password": "$2b$12$8x4B8x04ZRR2T01mqe98/uUjy1oJpxNxHkJrHBLaNiw6N1yOStqL.",
+        "role": "Job Seeker"
+    },
+    "Chakshu": {
+        "password": "$2b$12$bCXkXD/Kw93hi1H3JvX9TeGtYMJggDC5Ick6EgN76MMcPy6vPx5G6",
+        "role": "Job Seeker"
+    },
+    "Diya": {
+        "password": "$2b$12$oyoiSbwAnMfPrCvMRDUyi.R9dfWQmAujte6B92vpd1eH2WLaSTcLe",
+        "role": "Job Seeker"
+    },
+    "Haresh": {
+        "password": "$2b$12$Go6CdBRDF71wpds/rQtdJugUAFw9gAKxdOAgZuh8nFL4Sf72C/ajq",
+        "role": "Employer"
+    },
+    "Chetana": {
+        "password": "$2b$12$2.2CHTi2FxRycucTwef/H.7/isZEl.Aor48kpvWRuI2issi9AQKrK",
+        "role": "Job Seeker"
+    },
+    "Twinkle": {
+        "password": "$2b$12$VFDCYOHCLa1nYOIsFNlY2OS1i1EWKfKc9Rzc9so2fScFnVJGB9.Fa",
+        "role": "Employer"
+    },
+    "Dhwani": {
+        "password": "$2b$12$vip8oGVxMhw/ig01Xy2oRuuOK/nvXSrhZuBslRFSguZZD3nKwUroC",
+        "role": "Job Seeker"
+    }
+}
